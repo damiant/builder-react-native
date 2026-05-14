@@ -19,6 +19,8 @@
     "vp",
     "git *",
     "export *",
+    "expo",
+    "expo *",
     "rails *",
     "gem *",
     "bundle *",
