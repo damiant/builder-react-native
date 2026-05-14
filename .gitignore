@@ -2,6 +2,7 @@
 
 # dependencies
 node_modules/
+.builder/prototypes
 
 # Expo
 .expo/
